@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>웹요소의 내용 수정</title>
+  </head>
+  <body>
+    <button onclick="innerTxt()">innerText로 표시하기</button>
+    <button>innerHTML로 표시하기</button>
+    <h1>현재 시각:</h1>
+    <div id="current">
+      <!-- js 출력 -->
+    </div>
+    <script>
+      // 기본형
+      // 요소명.innerText = 내용
+      // 요소명.innerHTML = 내용
+      const now = new Date();
+      //   console.log(now);
+      function innerTxt() {
+        current.innerText = now;
+      }
+      
+    //   innerHTML 함수실행
+    function innerHm(){
+        current.innterHTML = `<strong> ${now} </strong>`
+    }
+    </script>
+  </body>
+</html>

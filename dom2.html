@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>속성 가져오거나 수정하기 메서드</title>
+  </head>
+  <body>
+    <a href="https://www.naver.com/">Naver</a>
+    <script>
+      // getAttribute("속성명")
+      const aE1 = document.querySelector("a");
+      console.log(aE1);
+      const href = aE1.getAttribute("href");
+      console.log(href);
+      //   속성을 수정하기 매서드
+      // 기본형
+    //   setAtteribute("속성형", "값");
+      aE1.setAttribute("href", "https://www.google.com/?hl=ko");
+      console.log(aE1);
+      aE1.innerText = "구글"
+      aE1.setAttribute("target" , "_blank")
+      aE1.setAttribute("title" , "구글로 이동")
+      aE1.setAttribute("class" , "gogle_link")
+    </script>
+  </body>
+</html>
